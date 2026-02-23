@@ -1,0 +1,288 @@
+body {
+  font-family: 'Arial', sans-serif;
+  color: #333;
+  background: #6b46c1;
+}
+
+.todo-card {
+  width: 900px;
+  max-width: 95%;
+  margin: 24px auto;
+  background: #fff;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.todo-title {
+  text-align: center;
+  margin: 6px 0 12px 0;
+  font-size: 22px;
+}
+
+.todo-add {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.todo-input {
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  width: 200px;
+  box-sizing: border-box;
+}
+
+.btn {
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  background: #f5f5f5;
+  cursor: pointer;
+  font-size: 14px;
+  color: #333;
+}
+
+.btn.primary {
+  background: #6b46c1;
+  color: white;
+  border-color: #5a3fb1;
+  min-width: 100px;
+}
+
+.btn.danger {
+  background: #ff6b6b;
+  color: white;
+  border-color: #e05555;
+}
+
+.btn.edit {
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  background: #f5f5f5;
+  cursor: pointer;
+  font-size: 14px;
+  color: black;
+}
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.task-main {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  flex: 1;
+}
+
+.task-name {
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.task-meta {
+  color: #666;
+  font-size: 14px;
+}
+
+.task-meta.small {
+  font-size: 13px;
+}
+
+.task-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.status-select {
+  padding: 6px;
+  border-radius: 6px;
+}
+
+.error {
+  color: #c53030;
+  margin-bottom: 8px;
+}
+
+.task-item .todo-input {
+  width: 100%;
+  margin-bottom: 6px;
+}
+
+@media (min-width: 900px) {
+  .todo-card {
+    margin: 12px 0;
+  }
+}
+
+.pagination {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.page-btn {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: #fff;
+  cursor: pointer;
+  color: #333;
+}
+
+.page-btn[disabled] {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.page-btn.active {
+  background: #6b46c1;
+  color: #fff;
+  border-color: #5936ad;
+}
+
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #6b46c1;
+}
+
+.auth-card {
+  width: 400px;
+  background: #fff;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.auth-title {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 16px;
+  color: #6b46c1;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.auth-link {
+  text-align: center;
+  color: #6b46c1;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.auth-link:hover {
+  text-decoration: underline;
+}
+
+.form-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar a {
+  color: #ffffff;
+  text-decoration: none;
+  margin: 0 12px;
+  font-size: 16px;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+.navbar .nav-left {
+  display: flex;
+  align-items: center;
+}
+
+.navbar .nav-right {
+  display: flex;
+  align-items: center;
+}
+
+input,
+select,
+textarea,
+button {
+  font-family: inherit;
+  font-size: 14px;
+  color: #333;
+  border: 1px solid #ccc;
+  background-color: #f9f9f9;
+  padding: 8px;
+  border-radius: 4px;
+  box-shadow: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus,
+button:focus {
+  outline: none;
+  border-color: #6b46c1;
+  box-shadow: 0 0 4px rgba(107, 70, 193, 0.5);
+}
+
+button {
+  cursor: pointer;
+  background-color: #6b46c1;
+  color: white;
+  border: none;
+}
+
+button:hover {
+  background-color: #5a3fb1;
+}
+
+button:disabled {
+  background-color: #ddd;
+  color: #aaa;
+  cursor: not-allowed;
+}
